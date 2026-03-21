@@ -1,2 +1,2 @@
-# telegram-proxy-pc
+# proxy-pc
 
